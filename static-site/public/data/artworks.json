@@ -1,5 +1,170 @@
 [
   {
+    "id": "b88da63b-74b8-431e-8e9e-f0d0ee58ab98",
+    "title": "Historic Unionville",
+    "description": "30/30 - 30 paintings in 30 days. A building on Main Street Unionville I passed by many times but never thought to notice. Painted en plein air in early December 2026, before the first snowfall of the year.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797022288453-Unionville.webp",
+    "localImagePath": "/data/images/1797022288453-Unionville.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:51:28.688978+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "7d0ff366-4253-4b3b-86bd-f2c61c070512",
+    "title": "Lugano in Late April",
+    "description": "29/30 - 30 paintings in 30 days. The view of Lugano outside the train station. I went twice in late April, and the sun was equally bright and idyllic both times.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797022159449-Lugano%20in%20Late%20April.webp",
+    "localImagePath": "/data/images/1797022159449-Lugano-in-Late-April.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:49:19.844197+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "f90303ff-bd63-4c5d-89bf-a8c8edc4c63f",
+    "title": "Disentis Muster",
+    "description": "23/30 - 30 paintings in 30 days. A sunset captured at a Swiss ski resort on the first night of an exchange semester trip.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797022001741-Disentis%20Muster.webp",
+    "localImagePath": "/data/images/1797022001741-Disentis-Muster.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:46:42.029467+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "8377eec5-606f-4609-9e98-e90dffc3a3ac",
+    "title": "Rendezviews",
+    "description": "28/30 - 30 paintings in 30 days. A photo I took at an intern social. August 2026, Toronto.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021841648-Rendezviews.webp",
+    "localImagePath": "/data/images/1797021841648-Rendezviews.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:44:01.963628+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "d068ccb4-5647-48e5-9549-d905a03da4d2",
+    "title": "Pastel Zurich",
+    "description": "27/30 - 30 paintings in 30 days. A street in Zurich old town with a row of pastel houses, May 2026.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021790268-Pastel%20Zurich.webp",
+    "localImagePath": "/data/images/1797021790268-Pastel-Zurich.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:43:10.521519+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "59444cda-6227-4feb-af27-471900dca43c",
+    "title": "Strawberry Parfait",
+    "description": "26/30 - 30 paintings in 30 days. My friend's photo of a strawberry parfait she had.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021716476-Strawberry%20Parfait.webp",
+    "localImagePath": "/data/images/1797021716476-Strawberry-Parfait.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:41:56.868369+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "624736d1-dc87-4683-8775-2bff79d7c85c",
+    "title": "Star Ferry",
+    "description": "25/30 - 30 paintings in 30 days. Tsim Sha Tsui Star Ferry Terminal, taken on a trip back to Hong Kong, August 2026.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021596441-Star%20Ferry.webp",
+    "localImagePath": "/data/images/1797021596441-Star-Ferry.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:39:56.712083+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "e4f500ca-717d-4d52-83f8-712a27b50625",
+    "title": "Spiesortor",
+    "description": "24/30 - 30 paintings in 30 days. A familiar afternoon scene I saw daily while living in St. Gallen, Switzerland, during my exchange semester.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021512281-Spiesortor.webp",
+    "localImagePath": "/data/images/1797021512281-Spiesortor.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:38:32.719364+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "0b9a5426-6a3e-469b-8efe-03adc504d4fa",
+    "title": "Hope, British Columbia",
+    "description": "22/30 - 30 paintings in 30 days. A painting done from a physical film photo in the 1990s. Hope is a mountain town in BC north of Vancouver, with expansive mountains beyond the area.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021426591-Hope,%20British%20Columbia.webp",
+    "localImagePath": "/data/images/1797021426591-Hope-British-Columbia.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:37:06.897419+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "61d08f87-19a6-4c52-8ea2-5eaac7b40fd3",
+    "title": "Park View",
+    "description": "21/30 - 30 paintings in 30 days. A painting done en plein air on a hilly park. Retouched in the studio and on a park table.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021292278-Park%20View.webp",
+    "localImagePath": "/data/images/1797021292278-Park-View.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:34:52.742389+00:00",
+    "isArtistPick": false
+  },
+  {
+    "id": "b549b5c4-b1b5-443e-bcb7-ebf31a1ff31a",
+    "title": "Overlooking Pilatus",
+    "description": "20/30 - 30 paintings in 30 days. The view overlooking Lucerne and its surroundings on a cable car to Mt. Pilatus. Photo taken in early April, at the base of the mountain.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797021215631-Overlooking%20Pilatus.webp",
+    "localImagePath": "/data/images/1797021215631-Overlooking-Pilatus.webp",
+    "collections": [
+      "2026",
+      "30 in 30"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "8\" x 8\"",
+    "createdAt": "2026-12-11T20:33:35.898303+00:00",
+    "isArtistPick": false
+  },
+  {
     "id": "380f8095-c0ab-475c-89d4-18bcbc58ed08",
     "title": "Promenade in Lyon",
     "description": "19/30 - 30 paintings in 30 days. An arrondissement in Lyon by the river Saône. Photo taken on my first time in France, delirious after a seven-hour Flixbus ride.",
@@ -63,8 +228,8 @@
     "id": "bad400f7-e7bd-4f8b-af3f-298bed26dbac",
     "title": "Copper Bouquet",
     "description": "11/30 - 30 paintings in 30 days. A friend's photo of a bouquet in Greece, summer 2025.",
-    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1795109451061-DSCN0844.webp",
-    "localImagePath": "/data/images/1795109451061-DSCN0844.webp",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797020351258-Copper%20Bouquet.webp",
+    "localImagePath": "/data/images/1797020351258-Copper-Bouquet.webp",
     "collections": [
       "2026",
       "30 in 30"
@@ -93,8 +258,8 @@
     "id": "9b33161f-aadc-48d3-a035-0dd3f91ff273",
     "title": "Golden Pavillion",
     "description": "14/30 - 30 paintings in 30 days. A friend's photo from her trip to Kyoto, Japan.",
-    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1795109217436-Golden%20Pavillion.webp",
-    "localImagePath": "/data/images/1795109217436-Golden-Pavillion.webp",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797020335473-Golden%20Pavillion.webp",
+    "localImagePath": "/data/images/1797020335473-Golden-Pavillion.webp",
     "collections": [
       "2026",
       "30 in 30"
@@ -108,8 +273,8 @@
     "id": "3e30bc17-7b17-4155-a319-a39237671d37",
     "title": "Evening Walk at the Pond",
     "description": "13/30 - 30 paintings in 30 days. A friend's photo from a walk in suburban Ontario.",
-    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1795109174214-Evening%20Walk.webp",
-    "localImagePath": "/data/images/1795109174214-Evening-Walk.webp",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797020317780-Evening%20Walk.webp",
+    "localImagePath": "/data/images/1797020317780-Evening-Walk.webp",
     "collections": [
       "2026",
       "30 in 30"
@@ -138,8 +303,8 @@
     "id": "23cc9fd6-6a5e-4afd-84aa-590ad977e544",
     "title": "London Town",
     "description": "10/30 - 30 paintings in 30 days. A friend's photo in London, England.",
-    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1795108995103-London%20Town.webp",
-    "localImagePath": "/data/images/1795108995103-London-Town.webp",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797020302648-London%20Town.webp",
+    "localImagePath": "/data/images/1797020302648-London-Town.webp",
     "collections": [
       "2026",
       "30 in 30"
@@ -198,8 +363,8 @@
     "id": "69529d50-535d-4f8d-862f-14fa526922ea",
     "title": "Geneva Blue",
     "description": "6/30 - 30 paintings in 30 days. Geneva's Jet D'eau on a warm April day.",
-    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794704251948-Geneva%20Blue.webp",
-    "localImagePath": "/data/images/1794704251948-Geneva-Blue.webp",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797022476810-Geneva%20Blue.webp",
+    "localImagePath": "/data/images/1797022476810-Geneva-Blue.webp",
     "collections": [
       "2026",
       "30 in 30"
@@ -228,8 +393,8 @@
     "id": "87c6a346-8c19-4929-806f-c747a4c9becc",
     "title": "Toronto Rooftop",
     "description": "4/30 - 30 paintings in 30 days. From a rooftop in Toronto's Financial District on an August afternoon.",
-    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794704077027-Toronto%20Rooftop.webp",
-    "localImagePath": "/data/images/1794704077027-Toronto-Rooftop.webp",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797020369983-Toronto%20Rooftop.webp",
+    "localImagePath": "/data/images/1797020369983-Toronto-Rooftop.webp",
     "collections": [
       "2026",
       "30 in 30"
@@ -762,8 +927,8 @@
   },
   {
     "id": "5e33323c-f1ad-4f8e-8f1e-b73846dd33af",
-    "title": "This is the TWO",
-    "description": "Preliminary sketch to be hand-painted onto a crewneck. Drawn from a screenshot of my old Minecraft world.",
+    "title": "This is the Two",
+    "description": "Preliminary sketch to be hand-painted onto a sweater. Drawn from a screenshot of my old Minecraft world.",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1767587266880-1756687543373-DSCN6083.webp",
     "localImagePath": "/data/images/1767587266880-1756687543373-DSCN6083.webp",
     "collections": [
