@@ -1,5 +1,6 @@
 {
   "artworkIds": [
+    "c62dae4c-704d-4c1f-86e7-f19ed62b0e7d",
     "b88da63b-74b8-431e-8e9e-f0d0ee58ab98",
     "7d0ff366-4253-4b3b-86bd-f2c61c070512",
     "f90303ff-bd63-4c5d-89bf-a8c8edc4c63f",
@@ -112,8 +113,9 @@
   ],
   "collectionSlugs": [
     "2026",
-    "2025",
     "30-in-30",
+    "Sold",
+    "2025",
     "Sketchbook",
     "2024",
     "2023",

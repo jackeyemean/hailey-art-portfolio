@@ -2,7 +2,7 @@
   {
     "name": "2026",
     "slug": "2026",
-    "count": 47,
+    "count": 48,
     "thumbnail": "/data/images/1794701483844-Sun-on-Alps.webp",
     "artworkIds": [
       "2f29ade9-81e3-4e56-bd3a-07b05dcd81d3",
@@ -51,29 +51,8 @@
       "87c6a346-8c19-4929-806f-c747a4c9becc",
       "2b8e53c5-c391-4347-a1da-dfa65fac219c",
       "11f863b6-373a-435e-a193-d01a142dfae3",
-      "d953dcbd-e5d1-4c50-b458-8436fe9187a6"
-    ]
-  },
-  {
-    "name": "2025",
-    "slug": "2025",
-    "count": 14,
-    "thumbnail": "/data/images/1767587263531-1754901674980-DSCN3638.webp",
-    "artworkIds": [
-      "cb9716b7-0e6a-44dd-9855-5337023a6211",
-      "4b0745f5-e4e7-490d-83c7-408a3c0d3b0c",
-      "fc82351e-571d-4c7b-845d-04b295c17544",
-      "71c2071c-3c11-4f63-9fad-77d32203de14",
-      "ee8e71c9-8d91-4ded-9a88-30ba71664f81",
-      "d9bfd6f4-9223-4a9c-9ded-694973240cb6",
-      "89cb97ea-0ef7-4453-b002-3823306f43ee",
-      "31eb5e4b-5b2d-4bc2-ba7b-6d038627d645",
-      "25884757-42f3-4691-8623-14787b5dbe74",
-      "dc8e2221-0781-4dfd-9e78-30e472edba04",
-      "e602ff7f-957d-4aa7-95b1-4adb2f15ae8b",
-      "d7d5f963-4c04-4147-a449-e70425f4dc43",
-      "3c7fc665-d121-4989-9d02-cc3ef25e8dbd",
-      "a5a44363-3099-4ed9-b6d7-fcccf3aed166"
+      "d953dcbd-e5d1-4c50-b458-8436fe9187a6",
+      "c62dae4c-704d-4c1f-86e7-f19ed62b0e7d"
     ]
   },
   {
@@ -112,6 +91,42 @@
       "2b8e53c5-c391-4347-a1da-dfa65fac219c",
       "11f863b6-373a-435e-a193-d01a142dfae3",
       "d953dcbd-e5d1-4c50-b458-8436fe9187a6"
+    ]
+  },
+  {
+    "name": "Sold",
+    "slug": "Sold",
+    "count": 6,
+    "thumbnail": "/data/images/1797301588917-Lulu_Kona_Commission.webp",
+    "artworkIds": [
+      "c62dae4c-704d-4c1f-86e7-f19ed62b0e7d",
+      "f6821070-c455-412a-aff7-bf7c3b4e8a8f",
+      "fc82351e-571d-4c7b-845d-04b295c17544",
+      "fbc86581-f67d-45f5-b546-09e786118d2b",
+      "340ecf2b-3f06-4888-8453-8c61b2865810",
+      "1b6ce3c9-772b-49d4-a0ca-ac4a864a2d20"
+    ]
+  },
+  {
+    "name": "2025",
+    "slug": "2025",
+    "count": 14,
+    "thumbnail": "/data/images/1767587263531-1754901674980-DSCN3638.webp",
+    "artworkIds": [
+      "cb9716b7-0e6a-44dd-9855-5337023a6211",
+      "4b0745f5-e4e7-490d-83c7-408a3c0d3b0c",
+      "fc82351e-571d-4c7b-845d-04b295c17544",
+      "71c2071c-3c11-4f63-9fad-77d32203de14",
+      "ee8e71c9-8d91-4ded-9a88-30ba71664f81",
+      "d9bfd6f4-9223-4a9c-9ded-694973240cb6",
+      "89cb97ea-0ef7-4453-b002-3823306f43ee",
+      "31eb5e4b-5b2d-4bc2-ba7b-6d038627d645",
+      "25884757-42f3-4691-8623-14787b5dbe74",
+      "dc8e2221-0781-4dfd-9e78-30e472edba04",
+      "e602ff7f-957d-4aa7-95b1-4adb2f15ae8b",
+      "d7d5f963-4c04-4147-a449-e70425f4dc43",
+      "3c7fc665-d121-4989-9d02-cc3ef25e8dbd",
+      "a5a44363-3099-4ed9-b6d7-fcccf3aed166"
     ]
   },
   {

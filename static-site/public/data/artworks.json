@@ -1,5 +1,20 @@
 [
   {
+    "id": "c62dae4c-704d-4c1f-86e7-f19ed62b0e7d",
+    "title": "In Good Company",
+    "description": "Commissioned painting of Lulu and Kona in the sun.",
+    "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797301588917-Lulu_Kona_Commission.webp",
+    "localImagePath": "/data/images/1797301588917-Lulu_Kona_Commission.webp",
+    "collections": [
+      "2026",
+      "Sold"
+    ],
+    "medium": "Acrylic on canvas",
+    "dimensions": "11\" x 14\"",
+    "createdAt": "2026-12-15T02:26:29.474629+00:00",
+    "isArtistPick": false
+  },
+  {
     "id": "b88da63b-74b8-431e-8e9e-f0d0ee58ab98",
     "title": "Historic Unionville",
     "description": "30/30 - 30 paintings in 30 days. A building on Main Street Unionville I passed by many times but never thought to notice. Painted en plein air in early December 2026, before the first snowfall of the year.",
@@ -452,11 +467,12 @@
   {
     "id": "f6821070-c455-412a-aff7-bf7c3b4e8a8f",
     "title": "Island Getaway",
-    "description": "A photo my friend took in Puerto Princesa, Palawan Island, The Philippines. Summer 2025.",
+    "description": "Puerto Princesa, Palawan Island, The Philippines. Summer 2025.",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794431210318-Island%20Getaway.webp",
     "localImagePath": "/data/images/1794431210318-Island-Getaway.webp",
     "collections": [
-      "2026"
+      "2026",
+      "Sold"
     ],
     "medium": "Oil on canvas",
     "dimensions": "8\" x 11\"",
@@ -465,11 +481,12 @@
   },
   {
     "id": "fc82351e-571d-4c7b-845d-04b295c17544",
-    "title": "Summer Days in Taiwan",
-    "description": "From a photo my friend took in Taiwan, Summer 2025. Two corner stores, competing for convenience.",
+    "title": "Taiwan Summer",
+    "description": "Two corner stores, competing for convenience in Taiwan, Summer 2025.",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794430875298-Days%20in%20Taipei.webp",
     "localImagePath": "/data/images/1794430875298-Days-in-Taipei.webp",
     "collections": [
+      "Sold",
       "2025"
     ],
     "medium": "Acrylic on canvas",
@@ -746,11 +763,12 @@
   {
     "id": "fbc86581-f67d-45f5-b546-09e786118d2b",
     "title": "Spring on Bodensee",
-    "description": "A commission for my German teacher, who kindly showed me around her town of Arbon, Switzerland. April 2026.",
+    "description": "Commissioned painting of Arbon, Switzerland. Painted on a sunny day in April 2026 for my German teacher, who kindly showed me around her town of Arbon.",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794008656185-Arbon_Painting.webp",
     "localImagePath": "/data/images/1794008656185-Arbon_Painting.webp",
     "collections": [
-      "2026"
+      "2026",
+      "Sold"
     ],
     "medium": "Acrylic on canvas",
     "dimensions": "8\" x 11\"",
@@ -778,7 +796,8 @@
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1775745355449-Balcony.webp",
     "localImagePath": "/data/images/1775745355449-Balcony.webp",
     "collections": [
-      "2026"
+      "2026",
+      "Sold"
     ],
     "medium": "Oil on canvas",
     "dimensions": "8\" x 11\"",
@@ -792,7 +811,8 @@
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1775745263884-Three%20Ponds.webp",
     "localImagePath": "/data/images/1775745263884-Three-Ponds.webp",
     "collections": [
-      "2026"
+      "2026",
+      "Sold"
     ],
     "medium": "Acrylic on Canvas",
     "dimensions": "8\" x 8\"",
