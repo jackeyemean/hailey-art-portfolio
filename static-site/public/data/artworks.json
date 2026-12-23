@@ -2,7 +2,7 @@
   {
     "id": "c62dae4c-704d-4c1f-86e7-f19ed62b0e7d",
     "title": "In Good Company",
-    "description": "Commissioned painting of Lulu and Kona in the sun.",
+    "description": "Commissioned painting of Lulu and Kona in the sun.\nSold, $160 CAD",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1797301588917-Lulu_Kona_Commission.webp",
     "localImagePath": "/data/images/1797301588917-Lulu_Kona_Commission.webp",
     "collections": [
@@ -392,12 +392,13 @@
   {
     "id": "f284c4cb-1a8f-4618-ab97-460026d4044b",
     "title": "Luca",
-    "description": "5/30 - 30 paintings in 30 days. Happy dog :)",
+    "description": "5/30 - 30 paintings in 30 days. Happy dog :)\nSold, $90 CAD",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794704166949-Luca.webp",
     "localImagePath": "/data/images/1794704166949-Luca.webp",
     "collections": [
       "2026",
-      "30 in 30"
+      "30 in 30",
+      "Sold"
     ],
     "medium": "Acrylic on canvas",
     "dimensions": "8\" x 8\"",
@@ -763,7 +764,7 @@
   {
     "id": "fbc86581-f67d-45f5-b546-09e786118d2b",
     "title": "Spring on Bodensee",
-    "description": "Commissioned painting of Arbon, Switzerland. Painted on a sunny day in April 2026 for my German teacher, who kindly showed me around her town of Arbon.",
+    "description": "Commissioned painting of Arbon, Switzerland. Painted on a sunny day in April 2026 for my German teacher, who kindly showed me around her town of Arbon.\nSold, 70 EUR / $110 CAD",
     "imageUrl": "https://ozvgykzltkpsyifdqjtg.supabase.co/storage/v1/object/public/artwork-images/artworks/1794008656185-Arbon_Painting.webp",
     "localImagePath": "/data/images/1794008656185-Arbon_Painting.webp",
     "collections": [

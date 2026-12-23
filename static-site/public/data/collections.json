@@ -96,13 +96,14 @@
   {
     "name": "Sold",
     "slug": "Sold",
-    "count": 6,
+    "count": 7,
     "thumbnail": "/data/images/1797301588917-Lulu_Kona_Commission.webp",
     "artworkIds": [
       "c62dae4c-704d-4c1f-86e7-f19ed62b0e7d",
+      "fbc86581-f67d-45f5-b546-09e786118d2b",
+      "f284c4cb-1a8f-4618-ab97-460026d4044b",
       "f6821070-c455-412a-aff7-bf7c3b4e8a8f",
       "fc82351e-571d-4c7b-845d-04b295c17544",
-      "fbc86581-f67d-45f5-b546-09e786118d2b",
       "340ecf2b-3f06-4888-8453-8c61b2865810",
       "1b6ce3c9-772b-49d4-a0ca-ac4a864a2d20"
     ]
